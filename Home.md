@@ -11,25 +11,25 @@ Object properties of restcomm.Account:
     Uri
 
 GetAccount() - Complete, in testing. Example below.
-`           string AccountSid = "ACae6e420f425248d6a26948c17a9e2acf";
-            string AuthToken = "{Your Auth Token}";
-            string IpAddr = "10.0.0.230";
-            string Port = "8080";
-            RestCommRestClient restcomm = new RestCommRestClient(AccountSid, AuthToken, IpAddr, Port);
+           `string AccountSid = "ACae6e420f425248d6a26948c17a9e2acf";`
+            `string AuthToken = "{Your Auth Token}";`
+            `string IpAddr = "10.0.0.230";`
+            `string Port = "8080";`
+            `RestCommRestClient restcomm = new RestCommRestClient(AccountSid, AuthToken, IpAddr, Port);`
 
-            Account acct = restcomm.GetAccountInfo(AccountSid);
-`
+            `Account acct = restcomm.GetAccountInfo(AccountSid);`
+
 
 CreateSubAccount() - Complete, in testing. Example below.
-`           string AccountSid = "ACae6e420f425248d6a26948c17a9e2acf";
-            string AuthToken = "{Your Auth Token}";
-            string IpAddr = "10.0.0.230";
-            string Port = "8080";
-            RestCommRestClient restcomm = new RestCommRestClient(AccountSid, AuthToken, IpAddr, Port);
+           `string AccountSid = "ACae6e420f425248d6a26948c17a9e2acf";`
+            `string AuthToken = "{Your Auth Token}";`
+            `string IpAddr = "10.0.0.230";`
+            `string Port = "8080";`
+            `RestCommRestClient restcomm = new RestCommRestClient(AccountSid, AuthToken, IpAddr, Port);`
 
-            Account acct = restcomm.CreateSubAccount("FriendlyName",
-                "email@yahoo.com", "password");
-`
+            `Account acct = restcomm.CreateSubAccount("FriendlyName",`
+                `"email@yahoo.com", "password");`
+
 
 ListSubAccounts()
 
